@@ -1,0 +1,81 @@
+/* FODMAP Scanner — 日本語 */
+
+/* ステータス */
+"status.safe" = "安全";
+"status.caution" = "注意";
+"status.avoid" = "避ける";
+"status.unknown" = "不明";
+"status.sub.safe" = "IBSに対して安全と思われます";
+"status.sub.caution" = "少量のみ";
+"status.sub.avoid" = "FODMAPトリガーが含まれています";
+"status.sub.unknown" = "データベースにありません";
+
+/* スキャナー */
+"scanner.title" = "FODMAPスキャナー";
+"scanner.hint" = "バーコードを中央に合わせてスキャン";
+"scanner.analyzing" = "成分を分析中…";
+"scanner.error.not_found" = "製品が見つかりません。バーコードを手動で入力してください。";
+"scanner.error.timeout" = "接続がタイムアウトしました。インターネット接続を確認してください。";
+"scanner.error.generic" = "エラーが発生しました。もう一度お試しください。";
+
+/* 結果 */
+"result.title" = "スキャン結果";
+"result.back" = "戻る";
+"result.triggers" = "FODMAPトリガーが見つかりました";
+"result.ingredients" = "分析した成分";
+"result.serving" = "サービングサイズガイド";
+"result.scan_another" = "別の商品をスキャン";
+"result.unlock_portions" = "ポーションのロックを解除";
+"result.unlock_subtitle" = "Premiumでモナシュ認定のサービングサイズを取得。";
+
+/* 履歴 */
+"history.title" = "履歴";
+"history.empty" = "まだスキャンがありません";
+"history.empty_sub" = "製品をスキャンするとここに表示されます。";
+"history.locked" = "完全な履歴を見るにはアップグレード";
+
+/* 保存済み */
+"saved.title" = "保存した食品";
+"saved.empty" = "まだ保存した食品はありません";
+"saved.empty_sub" = "スキャン結果のブックマークをタップして保存。";
+
+/* 設定 */
+"settings.title" = "設定";
+"settings.premium_active" = "プレミアム有効";
+"settings.upgrade" = "プレミアムにアップグレード";
+"settings.upgrade_sub" = "無制限スキャン + 完全分析";
+"settings.diet" = "食事設定";
+"settings.strict_mode" = "ストリクトモード";
+"settings.strict_mode_sub" = "注意項目を避けるべきとして扱う";
+"settings.about" = "このアプリについて";
+"settings.legal" = "法的情報";
+"settings.privacy" = "プライバシーポリシー";
+"settings.terms" = "利用規約";
+"settings.restore" = "購入を復元";
+"settings.version" = "バージョン";
+"settings.fodmap_data" = "FODMAPデータ";
+"settings.restored_title" = "購入が復元されました";
+"settings.disclaimer" = "このアプリは情報提供のみを目的としており、医療アドバイスではありません。個別の食事指導については、常に登録された栄養士や医療従事者にご相談ください。FODMAPデータはモナシュ大学の研究に基づいています。";
+
+/* ペイウォール */
+"paywall.title" = "フルスキャナーをアンロック";
+"paywall.subtitle" = "あなたに安全なものを正確に知る";
+"paywall.feature.1" = "無制限のバーコードスキャン";
+"paywall.feature.2" = "完全な成分分析";
+"paywall.feature.3" = "サービングサイズのガイダンス";
+"paywall.feature.4" = "完全なスキャン履歴";
+"paywall.continue_free" = "無料で続ける";
+"paywall.restore" = "購入を復元";
+"paywall.cancel" = "いつでもキャンセル可能";
+"paywall.best_value" = "最高のお得感";
+
+/* オンボーディング */
+"onboarding.next" = "次へ";
+"onboarding.get_started" = "フルスキャナーをアンロック";
+"onboarding.continue_free" = "無料で続ける";
+"onboarding.screen1.title" = "安全なものを知る。\n即座に。";
+"onboarding.screen1.subtitle" = "食品ラベルに向けるだけ。数秒で答えが出ます。";
+"onboarding.screen2.title" = "IBSトリガー、\n解読済み。";
+"onboarding.screen2.subtitle" = "モナシュ大学のFODMAPガイドラインに基づいています。";
+"onboarding.screen3.title" = "ついに、恐れずに\nショッピング。";
+"onboarding.screen3.subtitle" = "25万以上の成分を分析済み。定期的に更新されます。";

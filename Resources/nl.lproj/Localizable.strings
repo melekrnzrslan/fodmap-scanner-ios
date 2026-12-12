@@ -1,0 +1,81 @@
+/* FODMAP Scanner — Nederlands */
+
+/* Status */
+"status.safe" = "Veilig";
+"status.caution" = "Voorzichtig";
+"status.avoid" = "Vermijden";
+"status.unknown" = "Onbekend";
+"status.sub.safe" = "Waarschijnlijk veilig voor PDS";
+"status.sub.caution" = "Alleen kleine porties";
+"status.sub.avoid" = "Bevat FODMAP-triggers";
+"status.sub.unknown" = "Niet in onze database";
+
+/* Scanner */
+"scanner.title" = "FODMAP Scanner";
+"scanner.hint" = "Centreer de barcode om te scannen";
+"scanner.analyzing" = "Ingrediënten analyseren…";
+"scanner.error.not_found" = "Product niet gevonden. Probeer de barcode handmatig in te voeren.";
+"scanner.error.timeout" = "Verbinding verlopen. Controleer uw internetverbinding.";
+"scanner.error.generic" = "Er is iets misgegaan. Probeer het opnieuw.";
+
+/* Resultaat */
+"result.title" = "Scanresultaat";
+"result.back" = "Terug";
+"result.triggers" = "FODMAP-triggers gevonden";
+"result.ingredients" = "Geanalyseerde ingrediënten";
+"result.serving" = "Portiegrootte-gids";
+"result.scan_another" = "Nog een scannen";
+"result.unlock_portions" = "Porties ontgrendelen";
+"result.unlock_subtitle" = "Krijg Monash-gecertificeerde portiesgroottes met Premium.";
+
+/* Geschiedenis */
+"history.title" = "Geschiedenis";
+"history.empty" = "Nog geen scans";
+"history.empty_sub" = "Scan een product om het hier te zien.";
+"history.locked" = "Upgrade om volledige geschiedenis te zien";
+
+/* Opgeslagen */
+"saved.title" = "Opgeslagen voedingsmiddelen";
+"saved.empty" = "Nog geen opgeslagen voedingsmiddelen";
+"saved.empty_sub" = "Tik op het bladwijzer in een scanresultaat om het op te slaan.";
+
+/* Instellingen */
+"settings.title" = "Instellingen";
+"settings.premium_active" = "Premium actief";
+"settings.upgrade" = "Upgraden naar Premium";
+"settings.upgrade_sub" = "Onbeperkte scans + volledige analyse";
+"settings.diet" = "Dieetinstellingen";
+"settings.strict_mode" = "Strikte modus";
+"settings.strict_mode_sub" = "Voorzichtige items behandelen als vermijden";
+"settings.about" = "Over deze app";
+"settings.legal" = "Juridisch";
+"settings.privacy" = "Privacybeleid";
+"settings.terms" = "Gebruiksvoorwaarden";
+"settings.restore" = "Aankopen herstellen";
+"settings.version" = "Versie";
+"settings.fodmap_data" = "FODMAP-gegevens";
+"settings.restored_title" = "Aankopen hersteld";
+"settings.disclaimer" = "Deze app is alleen voor informatiedoeleinden en vormt geen medisch advies. Raadpleeg altijd een geregistreerde diëtist of zorgverlener voor gepersonaliseerde voedingsbegeleiding. FODMAP-gegevens zijn gebaseerd op onderzoek van de Monash University.";
+
+/* Betaalmuur */
+"paywall.title" = "Volledige scanner ontgrendelen";
+"paywall.subtitle" = "Weet precies wat veilig voor u is";
+"paywall.feature.1" = "Onbeperkte barcode-scans";
+"paywall.feature.2" = "Volledige ingrediëntenanalyse";
+"paywall.feature.3" = "Portiegrootte-begeleiding";
+"paywall.feature.4" = "Complete scangeschiedenis";
+"paywall.continue_free" = "Gratis doorgaan";
+"paywall.restore" = "Aankopen herstellen";
+"paywall.cancel" = "Op elk moment opzeggen";
+"paywall.best_value" = "BESTE WAARDE";
+
+/* Onboarding */
+"onboarding.next" = "Volgende";
+"onboarding.get_started" = "Volledige scanner ontgrendelen";
+"onboarding.continue_free" = "Gratis doorgaan";
+"onboarding.screen1.title" = "Weet wat veilig is.\nDirect.";
+"onboarding.screen1.subtitle" = "Wijs naar elk voedseletiket. Antwoord in seconden.";
+"onboarding.screen2.title" = "IBS-triggers,\nontcijferd.";
+"onboarding.screen2.subtitle" = "Gebaseerd op FODMAP-richtlijnen van de Monash University.";
+"onboarding.screen3.title" = "Eindelijk, zonder angst\nwinkelen.";
+"onboarding.screen3.subtitle" = "Meer dan 250.000 ingrediënten geanalyseerd. Regelmatig bijgewerkt.";

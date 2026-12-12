@@ -1,0 +1,81 @@
+/* FODMAP Scanner — English */
+
+/* Status */
+"status.safe" = "Safe";
+"status.caution" = "Caution";
+"status.avoid" = "Avoid";
+"status.unknown" = "Unknown";
+"status.sub.safe" = "Likely safe for IBS";
+"status.sub.caution" = "Small portions only";
+"status.sub.avoid" = "Contains FODMAP triggers";
+"status.sub.unknown" = "Not in our database";
+
+/* Scanner */
+"scanner.title" = "FODMAP Scanner";
+"scanner.hint" = "Center the barcode to scan";
+"scanner.analyzing" = "Analyzing ingredients…";
+"scanner.error.not_found" = "Product not found. Try entering the barcode manually.";
+"scanner.error.timeout" = "Connection timed out. Check your internet connection.";
+"scanner.error.generic" = "Something went wrong. Please try again.";
+
+/* Result */
+"result.title" = "Scan Result";
+"result.back" = "Back";
+"result.triggers" = "FODMAP Triggers Found";
+"result.ingredients" = "Ingredients Analyzed";
+"result.serving" = "Serving Size Guide";
+"result.scan_another" = "Scan Another";
+"result.unlock_portions" = "Unlock Portions";
+"result.unlock_subtitle" = "Get Monash-certified serving sizes with Premium.";
+
+/* History */
+"history.title" = "History";
+"history.empty" = "No scans yet";
+"history.empty_sub" = "Scan a product to see it here.";
+"history.locked" = "Upgrade to see full history";
+
+/* Saved */
+"saved.title" = "Saved Foods";
+"saved.empty" = "No saved foods yet";
+"saved.empty_sub" = "Tap the bookmark on any scan result to save it.";
+
+/* Settings */
+"settings.title" = "Settings";
+"settings.premium_active" = "Premium Active";
+"settings.upgrade" = "Upgrade to Premium";
+"settings.upgrade_sub" = "Unlimited scans + full analysis";
+"settings.diet" = "Diet Settings";
+"settings.strict_mode" = "Strict Mode";
+"settings.strict_mode_sub" = "Treat Caution items as Avoid";
+"settings.about" = "About This App";
+"settings.legal" = "Legal";
+"settings.privacy" = "Privacy Policy";
+"settings.terms" = "Terms of Use";
+"settings.restore" = "Restore Purchases";
+"settings.version" = "Version";
+"settings.fodmap_data" = "FODMAP Data";
+"settings.restored_title" = "Purchases Restored";
+"settings.disclaimer" = "This app is for informational purposes only and does not constitute medical advice. Always consult a registered dietitian or healthcare provider for personalized dietary guidance. FODMAP data is based on Monash University research.";
+
+/* Paywall */
+"paywall.title" = "Unlock Full Scanner";
+"paywall.subtitle" = "Know exactly what's safe for you";
+"paywall.feature.1" = "Unlimited barcode scans";
+"paywall.feature.2" = "Full ingredient analysis";
+"paywall.feature.3" = "Serving size guidance";
+"paywall.feature.4" = "Complete scan history";
+"paywall.continue_free" = "Continue for Free";
+"paywall.restore" = "Restore Purchases";
+"paywall.cancel" = "Cancel anytime";
+"paywall.best_value" = "BEST VALUE";
+
+/* Onboarding */
+"onboarding.next" = "Next";
+"onboarding.get_started" = "Unlock Full Scanner";
+"onboarding.continue_free" = "Continue for Free";
+"onboarding.screen1.title" = "Know what's safe.\nInstantly.";
+"onboarding.screen1.subtitle" = "Point at any food label. Get an answer in seconds.";
+"onboarding.screen2.title" = "IBS triggers,\ndecoded.";
+"onboarding.screen2.subtitle" = "Based on Monash University FODMAP guidelines.";
+"onboarding.screen3.title" = "Finally, shop\nwithout fear.";
+"onboarding.screen3.subtitle" = "Over 250,000 ingredients analyzed. Updated regularly.";

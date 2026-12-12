@@ -1,0 +1,81 @@
+/* FODMAP Scanner — Français */
+
+/* Statut */
+"status.safe" = "Sûr";
+"status.caution" = "Attention";
+"status.avoid" = "À éviter";
+"status.unknown" = "Inconnu";
+"status.sub.safe" = "Probablement sûr pour le SII";
+"status.sub.caution" = "Petites portions uniquement";
+"status.sub.avoid" = "Contient des déclencheurs FODMAP";
+"status.sub.unknown" = "Pas dans notre base de données";
+
+/* Scanner */
+"scanner.title" = "FODMAP Scanner";
+"scanner.hint" = "Centrez le code-barres pour scanner";
+"scanner.analyzing" = "Analyse des ingrédients…";
+"scanner.error.not_found" = "Produit introuvable. Essayez de saisir le code-barres manuellement.";
+"scanner.error.timeout" = "Connexion expirée. Vérifiez votre connexion internet.";
+"scanner.error.generic" = "Une erreur s'est produite. Veuillez réessayer.";
+
+/* Résultat */
+"result.title" = "Résultat du scan";
+"result.back" = "Retour";
+"result.triggers" = "Déclencheurs FODMAP trouvés";
+"result.ingredients" = "Ingrédients analysés";
+"result.serving" = "Guide des portions";
+"result.scan_another" = "Scanner un autre";
+"result.unlock_portions" = "Débloquer les portions";
+"result.unlock_subtitle" = "Obtenez les tailles de portions certifiées Monash avec Premium.";
+
+/* Historique */
+"history.title" = "Historique";
+"history.empty" = "Aucun scan pour l'instant";
+"history.empty_sub" = "Scannez un produit pour le voir ici.";
+"history.locked" = "Passez à la version supérieure pour voir l'historique complet";
+
+/* Enregistrés */
+"saved.title" = "Aliments enregistrés";
+"saved.empty" = "Aucun aliment enregistré";
+"saved.empty_sub" = "Appuyez sur le signet d'un résultat de scan pour l'enregistrer.";
+
+/* Paramètres */
+"settings.title" = "Paramètres";
+"settings.premium_active" = "Premium actif";
+"settings.upgrade" = "Passer à Premium";
+"settings.upgrade_sub" = "Scans illimités + analyse complète";
+"settings.diet" = "Paramètres alimentaires";
+"settings.strict_mode" = "Mode strict";
+"settings.strict_mode_sub" = "Traiter les éléments Attention comme À éviter";
+"settings.about" = "À propos de cette app";
+"settings.legal" = "Mentions légales";
+"settings.privacy" = "Politique de confidentialité";
+"settings.terms" = "Conditions d'utilisation";
+"settings.restore" = "Restaurer les achats";
+"settings.version" = "Version";
+"settings.fodmap_data" = "Données FODMAP";
+"settings.restored_title" = "Achats restaurés";
+"settings.disclaimer" = "Cette application est fournie à titre informatif uniquement et ne constitue pas un avis médical. Consultez toujours un diététicien agréé ou un professionnel de santé. Les données FODMAP sont basées sur les recherches de l'Université Monash.";
+
+/* Paywall */
+"paywall.title" = "Débloquer le scanner complet";
+"paywall.subtitle" = "Sachez exactement ce qui est sûr pour vous";
+"paywall.feature.1" = "Scans de codes-barres illimités";
+"paywall.feature.2" = "Analyse complète des ingrédients";
+"paywall.feature.3" = "Conseils sur les portions";
+"paywall.feature.4" = "Historique de scans complet";
+"paywall.continue_free" = "Continuer gratuitement";
+"paywall.restore" = "Restaurer les achats";
+"paywall.cancel" = "Annulez à tout moment";
+"paywall.best_value" = "MEILLEURE OFFRE";
+
+/* Onboarding */
+"onboarding.next" = "Suivant";
+"onboarding.get_started" = "Débloquer le scanner complet";
+"onboarding.continue_free" = "Continuer gratuitement";
+"onboarding.screen1.title" = "Sachez ce qui est sûr.\nInstantanément.";
+"onboarding.screen1.subtitle" = "Pointez vers n'importe quelle étiquette alimentaire. Réponse en quelques secondes.";
+"onboarding.screen2.title" = "Déclencheurs du SII,\ndécodés.";
+"onboarding.screen2.subtitle" = "Basé sur les directives FODMAP de l'Université Monash.";
+"onboarding.screen3.title" = "Enfin, faites vos courses\nsans crainte.";
+"onboarding.screen3.subtitle" = "Plus de 250 000 ingrédients analysés. Mis à jour régulièrement.";

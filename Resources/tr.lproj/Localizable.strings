@@ -1,0 +1,81 @@
+/* FODMAP Scanner — Türkçe */
+
+/* Durum */
+"status.safe" = "Güvenli";
+"status.caution" = "Dikkat";
+"status.avoid" = "Kaçın";
+"status.unknown" = "Bilinmiyor";
+"status.sub.safe" = "IBS için muhtemelen güvenli";
+"status.sub.caution" = "Yalnızca küçük porsiyonlar";
+"status.sub.avoid" = "FODMAP tetikleyici içeriyor";
+"status.sub.unknown" = "Veritabanımızda yok";
+
+/* Tarayıcı */
+"scanner.title" = "FODMAP Tarayıcı";
+"scanner.hint" = "Barkodu merkeze getirin";
+"scanner.analyzing" = "İçerikler analiz ediliyor…";
+"scanner.error.not_found" = "Ürün bulunamadı. Barkodu manuel girin.";
+"scanner.error.timeout" = "Bağlantı zaman aşımına uğradı. İnternet bağlantınızı kontrol edin.";
+"scanner.error.generic" = "Bir hata oluştu. Lütfen tekrar deneyin.";
+
+/* Sonuç */
+"result.title" = "Tarama Sonucu";
+"result.back" = "Geri";
+"result.triggers" = "FODMAP Tetikleyiciler";
+"result.ingredients" = "Analiz Edilen İçerikler";
+"result.serving" = "Porsiyon Rehberi";
+"result.scan_another" = "Başka Ürün Tara";
+"result.unlock_portions" = "Porsiyon Bilgisini Aç";
+"result.unlock_subtitle" = "Premium ile Monash sertifikalı porsiyon boyutlarını görün.";
+
+/* Geçmiş */
+"history.title" = "Geçmiş";
+"history.empty" = "Henüz tarama yok";
+"history.empty_sub" = "Bir ürün tarayın, burada görünsün.";
+"history.locked" = "Tüm geçmişi görmek için yükseltin";
+
+/* Kaydedilenler */
+"saved.title" = "Kaydedilen Gıdalar";
+"saved.empty" = "Henüz kaydedilen gıda yok";
+"saved.empty_sub" = "Tarama sonucunda yer imi simgesine dokunun.";
+
+/* Ayarlar */
+"settings.title" = "Ayarlar";
+"settings.premium_active" = "Premium Aktif";
+"settings.upgrade" = "Premium'a Geç";
+"settings.upgrade_sub" = "Sınırsız tarama + tam analiz";
+"settings.diet" = "Diyet Ayarları";
+"settings.strict_mode" = "Katı Mod";
+"settings.strict_mode_sub" = "Dikkat gerektiren öğeleri Kaçın olarak say";
+"settings.about" = "Bu Uygulama Hakkında";
+"settings.legal" = "Yasal";
+"settings.privacy" = "Gizlilik Politikası";
+"settings.terms" = "Kullanım Koşulları";
+"settings.restore" = "Satın Alımları Geri Yükle";
+"settings.version" = "Sürüm";
+"settings.fodmap_data" = "FODMAP Verisi";
+"settings.restored_title" = "Satın Alımlar Geri Yüklendi";
+"settings.disclaimer" = "Bu uygulama yalnızca bilgilendirme amaçlıdır ve tıbbi tavsiye niteliği taşımaz. Kişisel diyet rehberliği için her zaman bir diyetisyen veya sağlık uzmanına danışın. FODMAP verileri Monash Üniversitesi araştırmalarına dayanmaktadır.";
+
+/* Ödeme Ekranı */
+"paywall.title" = "Tam Tarayıcıyı Aç";
+"paywall.subtitle" = "Sizin için neyin güvenli olduğunu tam olarak öğrenin";
+"paywall.feature.1" = "Sınırsız barkod taraması";
+"paywall.feature.2" = "Tam içerik analizi";
+"paywall.feature.3" = "Porsiyon boyutu rehberliği";
+"paywall.feature.4" = "Eksiksiz tarama geçmişi";
+"paywall.continue_free" = "Ücretsiz Devam Et";
+"paywall.restore" = "Satın Alımları Geri Yükle";
+"paywall.cancel" = "İstediğiniz zaman iptal edin";
+"paywall.best_value" = "EN İYİ DEĞER";
+
+/* Tanıtım */
+"onboarding.next" = "İleri";
+"onboarding.get_started" = "Tam Tarayıcıyı Aç";
+"onboarding.continue_free" = "Ücretsiz Devam Et";
+"onboarding.screen1.title" = "Neyin güvenli olduğunu öğren.\nHemen.";
+"onboarding.screen1.subtitle" = "Herhangi bir gıda etiketine tutun. Saniyeler içinde yanıt alın.";
+"onboarding.screen2.title" = "IBS tetikleyicileri,\nçözüldü.";
+"onboarding.screen2.subtitle" = "Monash Üniversitesi FODMAP yönergelerine dayanmaktadır.";
+"onboarding.screen3.title" = "Artık korkmadan\nalışveriş yapın.";
+"onboarding.screen3.subtitle" = "250.000'den fazla içerik analiz edildi. Düzenli olarak güncellenir.";

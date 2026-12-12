@@ -1,0 +1,2105 @@
+[
+  {
+    "id": "garlic",
+    "name": "Garlic",
+    "aliases": [
+      "ail",
+      "knoblauch",
+      "aglio",
+      "sarımsak",
+      "garlic powder",
+      "garlic salt",
+      "garlic extract"
+    ],
+    "status": "avoid",
+    "category": "fructans",
+    "safe_serving_size": null,
+    "note": "One of the highest FODMAP foods. Even small amounts trigger symptoms in most IBS patients. Use garlic-infused oil instead (FODMAPs don't transfer to oil)."
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "aliases": [
+      "onions",
+      "spring onion bulb",
+      "brown onion",
+      "white onion",
+      "red onion",
+      "shallot",
+      "cipolla",
+      "soğan",
+      "zwiebel"
+    ],
+    "status": "avoid",
+    "category": "fructans",
+    "safe_serving_size": null,
+    "note": "Very high in fructans. Affects most IBS patients."
+  },
+  {
+    "id": "wheat",
+    "name": "Wheat",
+    "aliases": [
+      "wheat flour",
+      "whole wheat",
+      "whole grain wheat",
+      "wheat starch",
+      "wheat bran",
+      "wheat germ",
+      "durum wheat",
+      "semolina",
+      "spelt",
+      "kamut",
+      "farro",
+      "bulgur",
+      "einkorn",
+      "emmer",
+      "triticale",
+      "modified wheat starch",
+      "hydrolyzed wheat protein",
+      "buğday"
+    ],
+    "status": "avoid",
+    "category": "fructans",
+    "safe_serving_size": null,
+    "note": "Contains fructans. Gluten-free versions may still contain FODMAPs."
+  },
+  {
+    "id": "rye",
+    "name": "Rye",
+    "aliases": [
+      "rye flour",
+      "rye bread",
+      "çavdar"
+    ],
+    "status": "avoid",
+    "category": "fructans",
+    "safe_serving_size": null,
+    "note": "High in fructans."
+  },
+  {
+    "id": "barley",
+    "name": "Barley",
+    "aliases": [
+      "pearl barley",
+      "barley flour",
+      "arpa"
+    ],
+    "status": "avoid",
+    "category": "fructans",
+    "safe_serving_size": null,
+    "note": "High in fructans and GOS."
+  },
+  {
+    "id": "leek",
+    "name": "Leek",
+    "aliases": [
+      "leeks",
+      "pırasa"
+    ],
+    "status": "avoid",
+    "category": "fructans",
+    "safe_serving_size": "Green tops only, 1/4 cup",
+    "note": "Bulb is high FODMAP. Green tops are lower and may be tolerated in small amounts."
+  },
+  {
+    "id": "asparagus",
+    "name": "Asparagus",
+    "aliases": [
+      "kuşkonmaz"
+    ],
+    "status": "avoid",
+    "category": "fructans",
+    "safe_serving_size": null,
+    "note": "High in fructans."
+  },
+  {
+    "id": "artichoke",
+    "name": "Artichoke",
+    "aliases": [
+      "globe artichoke",
+      "artichoke hearts",
+      "enginar"
+    ],
+    "status": "avoid",
+    "category": "fructans",
+    "safe_serving_size": null,
+    "note": "Very high FODMAP food."
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "aliases": [
+      "apples",
+      "elma",
+      "cider apple",
+      "apple juice"
+    ],
+    "status": "avoid",
+    "category": "fructose",
+    "safe_serving_size": null,
+    "note": "High in fructose and polyols (sorbitol)."
+  },
+  {
+    "id": "pear",
+    "name": "Pear",
+    "aliases": [
+      "pears",
+      "armut",
+      "asian pear"
+    ],
+    "status": "avoid",
+    "category": "fructose",
+    "safe_serving_size": null,
+    "note": "High in fructose and sorbitol."
+  },
+  {
+    "id": "mango",
+    "name": "Mango",
+    "aliases": [
+      "mangoes",
+      "mango puree",
+      "mango juice",
+      "mango"
+    ],
+    "status": "avoid",
+    "category": "fructose",
+    "safe_serving_size": "1/4 cup (40g)",
+    "note": "High in fructose in large servings. Small portions may be tolerated."
+  },
+  {
+    "id": "watermelon",
+    "name": "Watermelon",
+    "aliases": [
+      "karpuz",
+      "watermelon juice"
+    ],
+    "status": "avoid",
+    "category": "fructose",
+    "safe_serving_size": null,
+    "note": "High in fructose and polyols."
+  },
+  {
+    "id": "honey",
+    "name": "Honey",
+    "aliases": [
+      "raw honey",
+      "manuka honey",
+      "bal",
+      "agave",
+      "agave syrup",
+      "agave nectar"
+    ],
+    "status": "avoid",
+    "category": "fructose",
+    "safe_serving_size": null,
+    "note": "Very high in fructose."
+  },
+  {
+    "id": "high fructose corn syrup",
+    "name": "High Fructose Corn Syrup",
+    "aliases": [
+      "hfcs",
+      "corn syrup",
+      "fructose corn syrup",
+      "glucose fructose syrup",
+      "isoglukoz"
+    ],
+    "status": "avoid",
+    "category": "fructose",
+    "safe_serving_size": null,
+    "note": "Concentrated fructose source."
+  },
+  {
+    "id": "milk",
+    "name": "Milk",
+    "aliases": [
+      "cow milk",
+      "whole milk",
+      "skim milk",
+      "low fat milk",
+      "2% milk",
+      "süt",
+      "lait",
+      "milch",
+      "latte",
+      "buttermilk"
+    ],
+    "status": "avoid",
+    "category": "lactose",
+    "safe_serving_size": null,
+    "note": "High in lactose. Use lactose-free milk or plant-based alternatives."
+  },
+  {
+    "id": "soft cheese",
+    "name": "Soft Cheese",
+    "aliases": [
+      "ricotta",
+      "cottage cheese",
+      "cream cheese",
+      "mascarpone",
+      "brie",
+      "camembert"
+    ],
+    "status": "avoid",
+    "category": "lactose",
+    "safe_serving_size": "1 tablespoon (30g) for ricotta",
+    "note": "Higher lactose than hard cheeses."
+  },
+  {
+    "id": "yogurt",
+    "name": "Yogurt",
+    "aliases": [
+      "yoghurt",
+      "yoğurt",
+      "greek yogurt",
+      "regular yogurt"
+    ],
+    "status": "caution",
+    "category": "lactose",
+    "safe_serving_size": "125g lactose-free or 2/3 cup regular",
+    "note": "Contains lactose. Lactose-free yogurt is safe. Greek yogurt in small amounts may be tolerated."
+  },
+  {
+    "id": "ice cream",
+    "name": "Ice Cream",
+    "aliases": [
+      "icecream",
+      "dondurma",
+      "gelato"
+    ],
+    "status": "avoid",
+    "category": "lactose",
+    "safe_serving_size": null,
+    "note": "High in lactose. Choose lactose-free or sorbet alternatives."
+  },
+  {
+    "id": "cauliflower",
+    "name": "Cauliflower",
+    "aliases": [
+      "karnabahar"
+    ],
+    "status": "avoid",
+    "category": "polyols",
+    "safe_serving_size": "1/4 cup (50g)",
+    "note": "High in mannitol. Small portions may be tolerated."
+  },
+  {
+    "id": "mushroom",
+    "name": "Mushroom",
+    "aliases": [
+      "mushrooms",
+      "mantar",
+      "button mushroom",
+      "portobello",
+      "shiitake",
+      "champignon"
+    ],
+    "status": "avoid",
+    "category": "polyols",
+    "safe_serving_size": "10 canned champignons (75g)",
+    "note": "High in mannitol. Canned in brine lower than fresh."
+  },
+  {
+    "id": "avocado",
+    "name": "Avocado",
+    "aliases": [
+      "avocados",
+      "avokado"
+    ],
+    "status": "caution",
+    "category": "polyols",
+    "safe_serving_size": "1/8 avocado (30g)",
+    "note": "Contains sorbitol. Small portions only."
+  },
+  {
+    "id": "cherry",
+    "name": "Cherry",
+    "aliases": [
+      "cherries",
+      "vişne",
+      "kiraz",
+      "maraschino cherry"
+    ],
+    "status": "avoid",
+    "category": "polyols",
+    "safe_serving_size": null,
+    "note": "High in sorbitol."
+  },
+  {
+    "id": "peach",
+    "name": "Peach",
+    "aliases": [
+      "peaches",
+      "şeftali",
+      "nectarine",
+      "nectarines"
+    ],
+    "status": "avoid",
+    "category": "polyols",
+    "safe_serving_size": null,
+    "note": "High in sorbitol."
+  },
+  {
+    "id": "plum",
+    "name": "Plum",
+    "aliases": [
+      "plums",
+      "erik",
+      "prune",
+      "prunes"
+    ],
+    "status": "avoid",
+    "category": "polyols",
+    "safe_serving_size": null,
+    "note": "High in sorbitol."
+  },
+  {
+    "id": "apricot",
+    "name": "Apricot",
+    "aliases": [
+      "apricots",
+      "kayısı",
+      "dried apricot"
+    ],
+    "status": "avoid",
+    "category": "polyols",
+    "safe_serving_size": null,
+    "note": "High in sorbitol. Dried fruit is more concentrated."
+  },
+  {
+    "id": "sorbitol",
+    "name": "Sorbitol",
+    "aliases": [
+      "sorbitol",
+      "e420",
+      "sorbitan",
+      "sorbit"
+    ],
+    "status": "avoid",
+    "category": "polyols",
+    "safe_serving_size": null,
+    "note": "Sugar alcohol. Used as sweetener in diet products."
+  },
+  {
+    "id": "mannitol",
+    "name": "Mannitol",
+    "aliases": [
+      "mannitol",
+      "e421",
+      "mannit"
+    ],
+    "status": "avoid",
+    "category": "polyols",
+    "safe_serving_size": null,
+    "note": "Sugar alcohol. Found in cauliflower and mushrooms."
+  },
+  {
+    "id": "xylitol",
+    "name": "Xylitol",
+    "aliases": [
+      "xylitol",
+      "e967",
+      "ksilitol"
+    ],
+    "status": "avoid",
+    "category": "polyols",
+    "safe_serving_size": null,
+    "note": "Sugar alcohol. Common in sugar-free gum and candy."
+  },
+  {
+    "id": "maltitol",
+    "name": "Maltitol",
+    "aliases": [
+      "maltitol",
+      "e965",
+      "maltit"
+    ],
+    "status": "avoid",
+    "category": "polyols",
+    "safe_serving_size": null,
+    "note": "Sugar alcohol. Common in sugar-free chocolate."
+  },
+  {
+    "id": "isomalt",
+    "name": "Isomalt",
+    "aliases": [
+      "isomalt",
+      "e953"
+    ],
+    "status": "avoid",
+    "category": "polyols",
+    "safe_serving_size": null,
+    "note": "Sugar alcohol."
+  },
+  {
+    "id": "lentil",
+    "name": "Lentil",
+    "aliases": [
+      "lentils",
+      "mercimek",
+      "red lentil",
+      "green lentil",
+      "brown lentil"
+    ],
+    "status": "caution",
+    "category": "galactans",
+    "safe_serving_size": "1/4 cup canned (60g), drained and rinsed",
+    "note": "GOS content. Canned lentils rinsed are much lower than dried cooked."
+  },
+  {
+    "id": "chickpea",
+    "name": "Chickpea",
+    "aliases": [
+      "chickpeas",
+      "nohut",
+      "garbanzo",
+      "garbanzo beans",
+      "hummus"
+    ],
+    "status": "caution",
+    "category": "galactans",
+    "safe_serving_size": "1/4 cup canned (42g), drained and rinsed",
+    "note": "GOS content. Canned and rinsed chickpeas are lower."
+  },
+  {
+    "id": "kidney bean",
+    "name": "Kidney Beans",
+    "aliases": [
+      "kidney beans",
+      "barbunya",
+      "red beans",
+      "baked beans"
+    ],
+    "status": "avoid",
+    "category": "galactans",
+    "safe_serving_size": null,
+    "note": "High in GOS."
+  },
+  {
+    "id": "black bean",
+    "name": "Black Beans",
+    "aliases": [
+      "black beans",
+      "siyah fasulye"
+    ],
+    "status": "avoid",
+    "category": "galactans",
+    "safe_serving_size": null,
+    "note": "High in GOS."
+  },
+  {
+    "id": "soy milk",
+    "name": "Soy Milk",
+    "aliases": [
+      "soymilk",
+      "soy beverage",
+      "soya milk",
+      "soya drink"
+    ],
+    "status": "avoid",
+    "category": "galactans",
+    "safe_serving_size": null,
+    "note": "High in GOS. Use rice milk or almond milk instead."
+  },
+  {
+    "id": "water",
+    "name": "Water",
+    "aliases": [
+      "still water",
+      "sparkling water",
+      "mineral water",
+      "su"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": null
+  },
+  {
+    "id": "rice",
+    "name": "Rice",
+    "aliases": [
+      "white rice",
+      "brown rice",
+      "basmati rice",
+      "jasmine rice",
+      "rice flour",
+      "pirinç",
+      "riz",
+      "rijst"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "All types of rice are low FODMAP."
+  },
+  {
+    "id": "oats",
+    "name": "Oats",
+    "aliases": [
+      "rolled oats",
+      "oatmeal",
+      "oat flour",
+      "oat bran",
+      "yulaf",
+      "avoine",
+      "porridge",
+      "quick oats",
+      "steel cut oats"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": "1/2 cup (52g) per serving",
+    "note": "Low FODMAP in moderate serving sizes."
+  },
+  {
+    "id": "corn",
+    "name": "Corn",
+    "aliases": [
+      "maize",
+      "cornmeal",
+      "corn flour",
+      "corn starch",
+      "popcorn",
+      "mısır",
+      "mais",
+      "sweetcorn"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP. Corn starch is safe."
+  },
+  {
+    "id": "potato",
+    "name": "Potato",
+    "aliases": [
+      "potatoes",
+      "patates",
+      "white potato",
+      "russet",
+      "yukon gold",
+      "kartoffel"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "All potato types are low FODMAP."
+  },
+  {
+    "id": "sweet potato",
+    "name": "Sweet Potato",
+    "aliases": [
+      "sweet potatoes",
+      "tatlı patates",
+      "yam",
+      "kumara"
+    ],
+    "status": "caution",
+    "category": "polyols",
+    "safe_serving_size": "1/2 cup (75g)",
+    "note": "Contains moderate polyols in larger servings."
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "aliases": [
+      "carrots",
+      "havuç",
+      "karotte",
+      "zanahoria"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP in all common serving sizes."
+  },
+  {
+    "id": "spinach",
+    "name": "Spinach",
+    "aliases": [
+      "baby spinach",
+      "spinach leaves",
+      "ıspanak",
+      "épinard"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "aliases": [
+      "tomatoes",
+      "domates",
+      "tomate",
+      "cherry tomato",
+      "roma tomato",
+      "plum tomato",
+      "tomato paste",
+      "tomato sauce",
+      "crushed tomatoes"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP in typical serving sizes."
+  },
+  {
+    "id": "bell pepper",
+    "name": "Bell Pepper",
+    "aliases": [
+      "capsicum",
+      "red pepper",
+      "green pepper",
+      "yellow pepper",
+      "biber",
+      "paprika",
+      "sweet pepper"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "cucumber",
+    "name": "Cucumber",
+    "aliases": [
+      "cucumbers",
+      "salatalık",
+      "gurke",
+      "concombre"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "zucchini",
+    "name": "Zucchini",
+    "aliases": [
+      "courgette",
+      "kabak",
+      "zucchini",
+      "zucchine"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "lettuce",
+    "name": "Lettuce",
+    "aliases": [
+      "iceberg lettuce",
+      "romaine",
+      "cos lettuce",
+      "mixed leaves",
+      "salata",
+      "laitue"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "kale",
+    "name": "Kale",
+    "aliases": [
+      "curly kale",
+      "lacinato kale",
+      "lahana"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "broccoli",
+    "name": "Broccoli",
+    "aliases": [
+      "brokoli",
+      "brokkoli",
+      "broccoli florets"
+    ],
+    "status": "caution",
+    "category": "fructans",
+    "safe_serving_size": "3/4 cup (75g) heads only",
+    "note": "The heads are lower FODMAP than the stalks. Moderate serving is fine."
+  },
+  {
+    "id": "cabbage",
+    "name": "Cabbage",
+    "aliases": [
+      "savoy cabbage",
+      "red cabbage",
+      "white cabbage",
+      "lahana",
+      "chou",
+      "kohl"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP in typical serving sizes."
+  },
+  {
+    "id": "green beans",
+    "name": "Green Beans",
+    "aliases": [
+      "string beans",
+      "snap beans",
+      "french beans",
+      "fasulye",
+      "haricot vert"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "eggplant",
+    "name": "Eggplant",
+    "aliases": [
+      "aubergine",
+      "patlıcan",
+      "melanzane",
+      "eggplants"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "strawberry",
+    "name": "Strawberry",
+    "aliases": [
+      "strawberries",
+      "çilek",
+      "fraise",
+      "fresa"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "blueberry",
+    "name": "Blueberry",
+    "aliases": [
+      "blueberries",
+      "yaban mersini",
+      "myrtille"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": "28 berries (60g)",
+    "note": "Low FODMAP in typical servings."
+  },
+  {
+    "id": "orange",
+    "name": "Orange",
+    "aliases": [
+      "oranges",
+      "portakal",
+      "orange juice",
+      "mandarin",
+      "clementine",
+      "tangerine"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "grape",
+    "name": "Grape",
+    "aliases": [
+      "grapes",
+      "üzüm",
+      "raisin",
+      "raisins",
+      "sultanas",
+      "currants"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Grapes are low FODMAP. Raisins may be higher due to concentration."
+  },
+  {
+    "id": "banana",
+    "name": "Banana",
+    "aliases": [
+      "bananas",
+      "muz",
+      "banane",
+      "plantain"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": "1 medium (100g)",
+    "note": "Ripe bananas are low FODMAP. Unripe can be higher."
+  },
+  {
+    "id": "kiwi",
+    "name": "Kiwi",
+    "aliases": [
+      "kiwifruit",
+      "kiwi fruit",
+      "kivi"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "pineapple",
+    "name": "Pineapple",
+    "aliases": [
+      "ananas",
+      "pineapples",
+      "pineapple juice"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "lemon",
+    "name": "Lemon",
+    "aliases": [
+      "lemons",
+      "limon",
+      "lime",
+      "limes",
+      "lemon juice",
+      "lime juice"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "egg",
+    "name": "Egg",
+    "aliases": [
+      "eggs",
+      "yumurta",
+      "oeuf",
+      "ei",
+      "egg white",
+      "egg yolk",
+      "whole egg"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Eggs are low FODMAP."
+  },
+  {
+    "id": "chicken",
+    "name": "Chicken",
+    "aliases": [
+      "chicken breast",
+      "chicken thigh",
+      "chicken drumstick",
+      "tavuk",
+      "poulet",
+      "huhn"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Plain chicken is low FODMAP."
+  },
+  {
+    "id": "beef",
+    "name": "Beef",
+    "aliases": [
+      "ground beef",
+      "beef steak",
+      "sirloin",
+      "dana",
+      "boeuf",
+      "rind",
+      "hamburger",
+      "mince"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Plain beef is low FODMAP."
+  },
+  {
+    "id": "pork",
+    "name": "Pork",
+    "aliases": [
+      "pork loin",
+      "pork chop",
+      "domuz",
+      "porc",
+      "schwein",
+      "bacon",
+      "prosciutto"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Plain pork is low FODMAP. Check marinades for high FODMAP ingredients."
+  },
+  {
+    "id": "salmon",
+    "name": "Salmon",
+    "aliases": [
+      "somon",
+      "saumon",
+      "lachs",
+      "atlantic salmon",
+      "smoked salmon",
+      "canned salmon"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "All plain fish and seafood are low FODMAP."
+  },
+  {
+    "id": "tuna",
+    "name": "Tuna",
+    "aliases": [
+      "tuna fish",
+      "ton balığı",
+      "thon",
+      "thunfisch",
+      "canned tuna"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "hard cheese",
+    "name": "Hard Cheese",
+    "aliases": [
+      "cheddar",
+      "parmesan",
+      "swiss cheese",
+      "gouda",
+      "emmental",
+      "pecorino",
+      "manchego",
+      "aged cheese",
+      "aged cheddar"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Aged cheeses are very low in lactose due to the aging process."
+  },
+  {
+    "id": "butter",
+    "name": "Butter",
+    "aliases": [
+      "tereyağı",
+      "beurre",
+      "butter",
+      "unsalted butter",
+      "salted butter"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low in lactose, safe in typical amounts."
+  },
+  {
+    "id": "lactose-free milk",
+    "name": "Lactose-Free Milk",
+    "aliases": [
+      "lactose free milk",
+      "lactose-free",
+      "lactofree",
+      "lacto free"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Lactose has been removed or broken down. Safe."
+  },
+  {
+    "id": "almond milk",
+    "name": "Almond Milk",
+    "aliases": [
+      "almond drink",
+      "badem sütü",
+      "lait d'amande"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": "240ml",
+    "note": "Low FODMAP in standard serving. Check for added inulin or chicory root."
+  },
+  {
+    "id": "oat milk",
+    "name": "Oat Milk",
+    "aliases": [
+      "oat drink",
+      "yulaf sütü",
+      "lait d'avoine"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": "30ml",
+    "note": "Small servings are low FODMAP. Larger amounts increase fructan load."
+  },
+  {
+    "id": "olive oil",
+    "name": "Olive Oil",
+    "aliases": [
+      "extra virgin olive oil",
+      "zeytinyağı",
+      "huile d'olive",
+      "olivenöl"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "All oils are FODMAP-free."
+  },
+  {
+    "id": "rapeseed oil",
+    "name": "Rapeseed Oil",
+    "aliases": [
+      "canola oil",
+      "canola",
+      "vegetable oil",
+      "kanola yağı"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "FODMAP-free."
+  },
+  {
+    "id": "sunflower oil",
+    "name": "Sunflower Oil",
+    "aliases": [
+      "sunflower seed oil",
+      "ayçiçek yağı",
+      "huile de tournesol"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "FODMAP-free."
+  },
+  {
+    "id": "sugar",
+    "name": "Sugar",
+    "aliases": [
+      "white sugar",
+      "cane sugar",
+      "granulated sugar",
+      "şeker",
+      "sucre",
+      "zucker",
+      "raw sugar",
+      "brown sugar",
+      "caster sugar",
+      "icing sugar",
+      "powdered sugar"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Table sugar (sucrose) is safe in moderate amounts."
+  },
+  {
+    "id": "maple syrup",
+    "name": "Maple Syrup",
+    "aliases": [
+      "akçaağaç şurubu",
+      "sirop d'érable",
+      "maple sugar"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": "2 tablespoons (53g)",
+    "note": "Low FODMAP in moderate amounts."
+  },
+  {
+    "id": "salt",
+    "name": "Salt",
+    "aliases": [
+      "sea salt",
+      "rock salt",
+      "kosher salt",
+      "tuz",
+      "sel",
+      "salz",
+      "sodium chloride"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "FODMAP-free."
+  },
+  {
+    "id": "black pepper",
+    "name": "Black Pepper",
+    "aliases": [
+      "ground pepper",
+      "white pepper",
+      "karabiber",
+      "poivre",
+      "pfeffer"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "cumin",
+    "name": "Cumin",
+    "aliases": [
+      "cumin seeds",
+      "ground cumin",
+      "kimyon"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "turmeric",
+    "name": "Turmeric",
+    "aliases": [
+      "ground turmeric",
+      "zerdeçal",
+      "curcumin",
+      "curcuma"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "ginger",
+    "name": "Ginger",
+    "aliases": [
+      "fresh ginger",
+      "ground ginger",
+      "ginger root",
+      "zencefil",
+      "ingwer",
+      "gingembre"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "cinnamon",
+    "name": "Cinnamon",
+    "aliases": [
+      "ground cinnamon",
+      "cinnamon stick",
+      "tarçın",
+      "cannelle",
+      "zimt"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "paprika",
+    "name": "Paprika",
+    "aliases": [
+      "sweet paprika",
+      "smoked paprika",
+      "red paprika",
+      "kırmızı biber",
+      "piment"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "cocoa",
+    "name": "Cocoa",
+    "aliases": [
+      "cocoa powder",
+      "cacao powder",
+      "unsweetened cocoa",
+      "kakao",
+      "raw cacao"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": "2 tablespoons (10g)",
+    "note": "Low FODMAP in small amounts."
+  },
+  {
+    "id": "dark chocolate",
+    "name": "Dark Chocolate",
+    "aliases": [
+      "70% chocolate",
+      "72% chocolate",
+      "bitter çikolata",
+      "chocolat noir"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": "30g",
+    "note": "Low FODMAP in moderate amounts. Avoid milk chocolate."
+  },
+  {
+    "id": "quinoa",
+    "name": "Quinoa",
+    "aliases": [
+      "quinoa flour",
+      "white quinoa",
+      "red quinoa",
+      "kinoa"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Naturally gluten-free grain. Low FODMAP."
+  },
+  {
+    "id": "almonds",
+    "name": "Almonds",
+    "aliases": [
+      "almond",
+      "badem",
+      "amande",
+      "mandeln",
+      "slivered almonds"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": "10 almonds (12g)",
+    "note": "Low FODMAP in small serving. Larger amounts increase fructan load."
+  },
+  {
+    "id": "walnuts",
+    "name": "Walnuts",
+    "aliases": [
+      "walnut",
+      "ceviz",
+      "noix"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": "10 walnut halves (30g)",
+    "note": "Low FODMAP in moderate serving."
+  },
+  {
+    "id": "inulin",
+    "name": "Inulin",
+    "aliases": [
+      "chicory root",
+      "chicory root extract",
+      "chicory root fiber",
+      "inulin fiber",
+      "fructooligosaccharides",
+      "fos"
+    ],
+    "status": "avoid",
+    "category": "fructans",
+    "safe_serving_size": null,
+    "note": "Concentrated prebiotic fiber. Added to many 'health' products. Very high FODMAP."
+  },
+  {
+    "id": "fructooligosaccharides",
+    "name": "Fructooligosaccharides",
+    "aliases": [
+      "fos",
+      "oligofructose",
+      "oligofructose"
+    ],
+    "status": "avoid",
+    "category": "fructans",
+    "safe_serving_size": null,
+    "note": "Prebiotic fiber. High FODMAP."
+  },
+  {
+    "id": "maltodextrin",
+    "name": "Maltodextrin",
+    "aliases": [
+      "malt dextrin"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP. Derived from starch."
+  },
+  {
+    "id": "xanthan gum",
+    "name": "Xanthan Gum",
+    "aliases": [
+      "e415",
+      "xanthan"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "citric acid",
+    "name": "Citric Acid",
+    "aliases": [
+      "e330",
+      "limon tuzu",
+      "acide citrique"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "soy sauce",
+    "name": "Soy Sauce",
+    "aliases": [
+      "tamari",
+      "shoyu",
+      "soja sauce",
+      "soya sauce",
+      "worcestershire sauce"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": "2 tablespoons",
+    "note": "Low FODMAP in typical amounts."
+  },
+  {
+    "id": "beetroot",
+    "name": "Beetroot",
+    "aliases": [
+      "beet",
+      "red beet",
+      "pancar",
+      "betterave",
+      "rote beete"
+    ],
+    "status": "caution",
+    "category": "fructans",
+    "safe_serving_size": "2 slices (20g) canned",
+    "note": "Canned and drained is lower. Fresh beetroot in large amounts is high FODMAP."
+  },
+  {
+    "id": "celery",
+    "name": "Celery",
+    "aliases": [
+      "kereviz",
+      "céleri",
+      "sellerie"
+    ],
+    "status": "caution",
+    "category": "polyols",
+    "safe_serving_size": "1 stalk (40g)",
+    "note": "Contains mannitol. Small portions tolerated by most."
+  },
+  {
+    "id": "pea",
+    "name": "Peas",
+    "aliases": [
+      "green peas",
+      "bezelye",
+      "petit pois",
+      "snow pea",
+      "snap pea"
+    ],
+    "status": "caution",
+    "category": "galactans",
+    "safe_serving_size": "1/4 cup (36g) frozen",
+    "note": "GOS content. Small portions usually tolerated."
+  },
+  {
+    "id": "corn syrup",
+    "name": "Corn Syrup",
+    "aliases": [
+      "glucose syrup",
+      "mısır şurubu"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Corn syrup (glucose) is different from high fructose corn syrup. Low FODMAP."
+  },
+  {
+    "id": "cream",
+    "name": "Cream",
+    "aliases": [
+      "heavy cream",
+      "whipping cream",
+      "heavy whipping cream",
+      "double cream",
+      "single cream",
+      "light cream",
+      "half and half",
+      "krem",
+      "krem santi",
+      "krema"
+    ],
+    "status": "avoid",
+    "category": "lactose",
+    "safe_serving_size": null,
+    "note": "High in lactose. Use lactose-free cream or coconut cream instead."
+  },
+  {
+    "id": "whey",
+    "name": "Whey",
+    "aliases": [
+      "whey protein",
+      "whey powder",
+      "whey protein concentrate",
+      "whey protein isolate",
+      "sweet whey",
+      "dried whey",
+      "milk whey",
+      "peynir alti suyu"
+    ],
+    "status": "avoid",
+    "category": "lactose",
+    "safe_serving_size": null,
+    "note": "Contains lactose. Whey protein isolate may have very low lactose."
+  },
+  {
+    "id": "nonfat milk",
+    "name": "Nonfat Milk",
+    "aliases": [
+      "skim milk",
+      "skim milk powder",
+      "nonfat dry milk",
+      "dried skim milk",
+      "powdered milk",
+      "milk powder",
+      "milk solids",
+      "yagsis sut tozu",
+      "nonfat milk solids",
+      "dry milk"
+    ],
+    "status": "avoid",
+    "category": "lactose",
+    "safe_serving_size": null,
+    "note": "Contains lactose. Use lactose-free alternatives."
+  },
+  {
+    "id": "sour cream",
+    "name": "Sour Cream",
+    "aliases": [
+      "soured cream",
+      "creme fraiche",
+      "eksi krema",
+      "cultured cream"
+    ],
+    "status": "avoid",
+    "category": "lactose",
+    "safe_serving_size": "1 tablespoon (20g)",
+    "note": "Contains lactose. Small amounts may be tolerated. Choose lactose-free versions."
+  },
+  {
+    "id": "lactose",
+    "name": "Lactose",
+    "aliases": [
+      "milk sugar",
+      "laktoz"
+    ],
+    "status": "avoid",
+    "category": "lactose",
+    "safe_serving_size": null,
+    "note": "Pure lactose — a direct trigger. Avoid."
+  },
+  {
+    "id": "condensed milk",
+    "name": "Condensed Milk",
+    "aliases": [
+      "sweetened condensed milk",
+      "evaporated milk",
+      "yogunlastirilmis sut"
+    ],
+    "status": "avoid",
+    "category": "lactose",
+    "safe_serving_size": null,
+    "note": "Very high in lactose due to concentration."
+  },
+  {
+    "id": "fructose",
+    "name": "Fructose",
+    "aliases": [
+      "crystalline fructose",
+      "fruit sugar",
+      "fruktoz",
+      "d-fructose"
+    ],
+    "status": "avoid",
+    "category": "fructose",
+    "safe_serving_size": null,
+    "note": "Pure fructose. Very high FODMAP. Avoid even small amounts."
+  },
+  {
+    "id": "dextrose",
+    "name": "Dextrose",
+    "aliases": [
+      "glucose",
+      "d-glucose",
+      "glucose powder",
+      "dekstroz",
+      "glukoz",
+      "corn sugar",
+      "grape sugar"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Glucose (dextrose) is well absorbed and is low FODMAP."
+  },
+  {
+    "id": "stevia",
+    "name": "Stevia",
+    "aliases": [
+      "stevia leaf",
+      "steviol glycosides",
+      "rebaudioside",
+      "reb a",
+      "stevia extract",
+      "stevya"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Natural zero-calorie sweetener. Low FODMAP."
+  },
+  {
+    "id": "erythritol",
+    "name": "Erythritol",
+    "aliases": [
+      "eritritol",
+      "e968"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Sugar alcohol largely absorbed before reaching the colon. Low FODMAP."
+  },
+  {
+    "id": "tapioca",
+    "name": "Tapioca",
+    "aliases": [
+      "tapioca starch",
+      "tapioca flour",
+      "cassava starch",
+      "cassava flour",
+      "tapioca pearls",
+      "manyok nishastasi",
+      "cassava"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP. Gluten-free thickener."
+  },
+  {
+    "id": "modified starch",
+    "name": "Modified Starch",
+    "aliases": [
+      "modified food starch",
+      "modified corn starch",
+      "modified tapioca starch",
+      "modified potato starch",
+      "acetylated starch",
+      "hydroxypropyl starch",
+      "e1404",
+      "e1412",
+      "e1422",
+      "e1440",
+      "e1450",
+      "food starch modified"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Usually corn or potato-based. Low FODMAP unless specified as wheat starch."
+  },
+  {
+    "id": "enriched flour",
+    "name": "Enriched Wheat Flour",
+    "aliases": [
+      "enriched flour",
+      "enriched bleached flour",
+      "all-purpose flour",
+      "plain flour",
+      "self-rising flour",
+      "wheat flour bleached",
+      "bleached flour",
+      "un",
+      "weizenmehl",
+      "farine de ble",
+      "harina de trigo"
+    ],
+    "status": "avoid",
+    "category": "fructans",
+    "safe_serving_size": null,
+    "note": "Wheat flour contains fructans. Use gluten-free flour instead."
+  },
+  {
+    "id": "oat flour",
+    "name": "Oat Flour",
+    "aliases": [
+      "oat powder",
+      "ground oats",
+      "yulaf unu"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": "1/2 cup (52g)",
+    "note": "Low FODMAP in moderate serving sizes."
+  },
+  {
+    "id": "soy lecithin",
+    "name": "Soy Lecithin",
+    "aliases": [
+      "lecithin",
+      "sunflower lecithin",
+      "lecithin e322",
+      "e322",
+      "soya lesitin",
+      "rapeseed lecithin"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Emulsifier. FODMAPs do not transfer to oil-based extracts like lecithin."
+  },
+  {
+    "id": "palm oil",
+    "name": "Palm Oil",
+    "aliases": [
+      "palm kernel oil",
+      "palm fat",
+      "palm shortening",
+      "hindistan cevizi yagi",
+      "palmitik yag"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "FODMAP-free oil."
+  },
+  {
+    "id": "coconut oil",
+    "name": "Coconut Oil",
+    "aliases": [
+      "coconut fat",
+      "virgin coconut oil",
+      "hindistan cevizi yagi"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "FODMAP-free oil."
+  },
+  {
+    "id": "monoglycerides",
+    "name": "Monoglycerides",
+    "aliases": [
+      "mono and diglycerides",
+      "diglycerides",
+      "mono- and diglycerides of fatty acids",
+      "e471",
+      "e472",
+      "monoglycerides of fatty acids"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Emulsifiers derived from fats. FODMAP-free."
+  },
+  {
+    "id": "soybean oil",
+    "name": "Soybean Oil",
+    "aliases": [
+      "soy oil",
+      "vegetable oil",
+      "soya yagi"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "FODMAP-free oil. FODMAPs are not present in refined oils."
+  },
+  {
+    "id": "natural flavors",
+    "name": "Natural Flavors",
+    "aliases": [
+      "natural flavour",
+      "natural flavor",
+      "natural flavouring",
+      "dogal aroma",
+      "aroma",
+      "flavoring",
+      "natural flavorings"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Generally low FODMAP. Amounts used are negligible."
+  },
+  {
+    "id": "artificial flavors",
+    "name": "Artificial Flavors",
+    "aliases": [
+      "artificial flavour",
+      "artificial flavor",
+      "artificial flavoring",
+      "artificial flavorings"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Synthetic compounds. Not a FODMAP concern."
+  },
+  {
+    "id": "sodium bicarbonate",
+    "name": "Sodium Bicarbonate",
+    "aliases": [
+      "baking soda",
+      "bicarbonate of soda",
+      "kabartma tozu",
+      "e500",
+      "bicarbonate"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "FODMAP-free leavening agent."
+  },
+  {
+    "id": "baking powder",
+    "name": "Baking Powder",
+    "aliases": [
+      "double acting baking powder",
+      "leavening"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "FODMAP-free leavening agent."
+  },
+  {
+    "id": "ascorbic acid",
+    "name": "Ascorbic Acid",
+    "aliases": [
+      "vitamin c",
+      "e300",
+      "sodium ascorbate",
+      "calcium ascorbate",
+      "c vitamini",
+      "ascorbate"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Vitamin C / antioxidant. FODMAP-free."
+  },
+  {
+    "id": "pectin",
+    "name": "Pectin",
+    "aliases": [
+      "apple pectin",
+      "citrus pectin",
+      "e440",
+      "pektin"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Soluble fiber. Low FODMAP in typical food amounts."
+  },
+  {
+    "id": "carrageenan",
+    "name": "Carrageenan",
+    "aliases": [
+      "irish moss",
+      "e407",
+      "karageenan"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Seaweed-derived thickener. FODMAP-free."
+  },
+  {
+    "id": "gelatin",
+    "name": "Gelatin",
+    "aliases": [
+      "gelatine",
+      "beef gelatin",
+      "pork gelatin",
+      "jelatin",
+      "collagen"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Animal-derived protein. FODMAP-free."
+  },
+  {
+    "id": "vinegar",
+    "name": "Vinegar",
+    "aliases": [
+      "apple cider vinegar",
+      "white vinegar",
+      "balsamic vinegar",
+      "red wine vinegar",
+      "white wine vinegar",
+      "distilled vinegar",
+      "sirke",
+      "essig",
+      "vinaigre"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP. Balsamic may be higher in very large amounts."
+  },
+  {
+    "id": "yeast",
+    "name": "Yeast",
+    "aliases": [
+      "active dry yeast",
+      "instant yeast",
+      "brewers yeast",
+      "nutritional yeast",
+      "maya",
+      "dried yeast"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": "2 teaspoons",
+    "note": "Low FODMAP in typical bread-making amounts."
+  },
+  {
+    "id": "coconut",
+    "name": "Coconut",
+    "aliases": [
+      "desiccated coconut",
+      "shredded coconut",
+      "coconut flakes",
+      "coconut milk",
+      "coconut cream",
+      "coconut water",
+      "hindistan cevizi",
+      "nariyal"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": "1/2 cup coconut milk (120ml)",
+    "note": "Coconut products are low FODMAP in standard servings."
+  },
+  {
+    "id": "peanut",
+    "name": "Peanut",
+    "aliases": [
+      "peanuts",
+      "groundnuts",
+      "peanut butter",
+      "peanut oil",
+      "fistik",
+      "erdnuss",
+      "cacahuete",
+      "groundnut"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP. Safe in normal portions."
+  },
+  {
+    "id": "sesame",
+    "name": "Sesame",
+    "aliases": [
+      "sesame seeds",
+      "sesame oil",
+      "tahini",
+      "susam",
+      "sesame seed"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "cocoa butter",
+    "name": "Cocoa Butter",
+    "aliases": [
+      "cacao butter",
+      "kakao yagi",
+      "theobroma oil"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Fat component of chocolate. FODMAP-free."
+  },
+  {
+    "id": "milk chocolate",
+    "name": "Milk Chocolate",
+    "aliases": [
+      "sutlu cikolata",
+      "chocolat au lait",
+      "latte al cioccolato"
+    ],
+    "status": "avoid",
+    "category": "lactose",
+    "safe_serving_size": null,
+    "note": "Contains milk/lactose. Choose dark chocolate (70%+) instead."
+  },
+  {
+    "id": "vanilla",
+    "name": "Vanilla",
+    "aliases": [
+      "vanilla extract",
+      "pure vanilla",
+      "vanilla bean",
+      "vanillin",
+      "vanilya",
+      "vanilla flavor"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Low FODMAP."
+  },
+  {
+    "id": "probiotics",
+    "name": "Probiotics",
+    "aliases": [
+      "live cultures",
+      "active cultures",
+      "live active cultures",
+      "lactobacillus",
+      "bifidobacterium",
+      "acidophilus",
+      "probiotic cultures",
+      "bifidus"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Probiotic bacteria are not a FODMAP concern."
+  },
+  {
+    "id": "cellulose",
+    "name": "Cellulose",
+    "aliases": [
+      "microcrystalline cellulose",
+      "cellulose powder",
+      "cellulose gel",
+      "e460",
+      "powdered cellulose"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Inert fiber filler. FODMAP-free."
+  },
+  {
+    "id": "sodium chloride",
+    "name": "Sodium Chloride",
+    "aliases": [
+      "table salt",
+      "iodized salt",
+      "sodium"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "FODMAP-free."
+  },
+  {
+    "id": "starch",
+    "name": "Starch",
+    "aliases": [
+      "corn starch",
+      "potato starch",
+      "food starch",
+      "nisasta",
+      "amido",
+      "amidon"
+    ],
+    "status": "safe",
+    "category": null,
+    "safe_serving_size": null,
+    "note": "Refined starch (corn or potato) is low FODMAP."
+  },
+  {
+    "id": "fermented milk",
+    "name": "Fermented Milk",
+    "aliases": [
+      "cultured milk",
+      "acidophilus milk",
+      "kefir",
+      "fermented dairy"
+    ],
+    "status": "caution",
+    "category": "lactose",
+    "safe_serving_size": "125ml",
+    "note": "Fermentation reduces lactose. Small amounts often tolerated."
+  },
+  {
+    "id": "cream cheese",
+    "name": "Cream Cheese",
+    "aliases": [
+      "labne",
+      "labneh",
+      "krem peynir"
+    ],
+    "status": "avoid",
+    "category": "lactose",
+    "safe_serving_size": "1 tablespoon (30g)",
+    "note": "Soft fresh cheese with moderate lactose."
+  },
+  {
+    "id": "whipped cream",
+    "name": "Whipped Cream",
+    "aliases": [
+      "whipping cream",
+      "chantilly",
+      "krem santi",
+      "canned whipped cream"
+    ],
+    "status": "avoid",
+    "category": "lactose",
+    "safe_serving_size": null,
+    "note": "High in lactose."
+  }
+]

@@ -1,0 +1,81 @@
+/* FODMAP Scanner — 简体中文 */
+
+/* 状态 */
+"status.safe" = "安全";
+"status.caution" = "注意";
+"status.avoid" = "避免";
+"status.unknown" = "未知";
+"status.sub.safe" = "对肠易激综合征可能安全";
+"status.sub.caution" = "仅限少量";
+"status.sub.avoid" = "含有FODMAP触发物";
+"status.sub.unknown" = "不在我们的数据库中";
+
+/* 扫描仪 */
+"scanner.title" = "FODMAP扫描仪";
+"scanner.hint" = "将条形码居中以进行扫描";
+"scanner.analyzing" = "正在分析成分…";
+"scanner.error.not_found" = "未找到产品。请尝试手动输入条形码。";
+"scanner.error.timeout" = "连接超时。请检查您的网络连接。";
+"scanner.error.generic" = "出现了问题。请重试。";
+
+/* 结果 */
+"result.title" = "扫描结果";
+"result.back" = "返回";
+"result.triggers" = "发现FODMAP触发物";
+"result.ingredients" = "已分析的成分";
+"result.serving" = "份量指南";
+"result.scan_another" = "扫描其他";
+"result.unlock_portions" = "解锁份量";
+"result.unlock_subtitle" = "使用Premium获取莫纳什认证的份量建议。";
+
+/* 历史 */
+"history.title" = "历史记录";
+"history.empty" = "暂无扫描记录";
+"history.empty_sub" = "扫描产品即可在此查看。";
+"history.locked" = "升级以查看完整历史记录";
+
+/* 已保存 */
+"saved.title" = "已保存的食品";
+"saved.empty" = "暂无已保存的食品";
+"saved.empty_sub" = "点击任何扫描结果上的书签即可保存。";
+
+/* 设置 */
+"settings.title" = "设置";
+"settings.premium_active" = "Premium已激活";
+"settings.upgrade" = "升级到Premium";
+"settings.upgrade_sub" = "无限扫描 + 完整分析";
+"settings.diet" = "饮食设置";
+"settings.strict_mode" = "严格模式";
+"settings.strict_mode_sub" = "将注意事项视为避免";
+"settings.about" = "关于此应用";
+"settings.legal" = "法律信息";
+"settings.privacy" = "隐私政策";
+"settings.terms" = "使用条款";
+"settings.restore" = "恢复购买";
+"settings.version" = "版本";
+"settings.fodmap_data" = "FODMAP数据";
+"settings.restored_title" = "购买已恢复";
+"settings.disclaimer" = "本应用仅供参考，不构成医疗建议。请始终咨询注册营养师或医疗保健提供者以获取个性化饮食指导。FODMAP数据基于莫纳什大学的研究。";
+
+/* 付费墙 */
+"paywall.title" = "解锁完整扫描仪";
+"paywall.subtitle" = "准确了解什么对您安全";
+"paywall.feature.1" = "无限条形码扫描";
+"paywall.feature.2" = "完整成分分析";
+"paywall.feature.3" = "份量指导";
+"paywall.feature.4" = "完整扫描历史";
+"paywall.continue_free" = "免费继续";
+"paywall.restore" = "恢复购买";
+"paywall.cancel" = "随时取消";
+"paywall.best_value" = "最佳性价比";
+
+/* 引导 */
+"onboarding.next" = "下一步";
+"onboarding.get_started" = "解锁完整扫描仪";
+"onboarding.continue_free" = "免费继续";
+"onboarding.screen1.title" = "了解什么是安全的。\n即刻。";
+"onboarding.screen1.subtitle" = "对准任何食品标签。几秒钟内获得答案。";
+"onboarding.screen2.title" = "肠易激综合征触发物，\n已解码。";
+"onboarding.screen2.subtitle" = "基于莫纳什大学FODMAP指南。";
+"onboarding.screen3.title" = "终于，无忧\n购物。";
+"onboarding.screen3.subtitle" = "超过25万种成分已分析。定期更新。";

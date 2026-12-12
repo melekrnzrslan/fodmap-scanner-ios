@@ -1,0 +1,81 @@
+/* FODMAP Scanner — العربية */
+
+/* الحالة */
+"status.safe" = "آمن";
+"status.caution" = "تنبيه";
+"status.avoid" = "تجنب";
+"status.unknown" = "غير معروف";
+"status.sub.safe" = "آمن على الأرجح لمتلازمة القولون العصبي";
+"status.sub.caution" = "أجزاء صغيرة فقط";
+"status.sub.avoid" = "يحتوي على محفزات FODMAP";
+"status.sub.unknown" = "غير موجود في قاعدة بياناتنا";
+
+/* الماسح */
+"scanner.title" = "ماسح FODMAP";
+"scanner.hint" = "ضع الباركود في المنتصف للمسح";
+"scanner.analyzing" = "جارٍ تحليل المكونات…";
+"scanner.error.not_found" = "المنتج غير موجود. جرب إدخال الباركود يدويًا.";
+"scanner.error.timeout" = "انتهت مهلة الاتصال. تحقق من اتصالك بالإنترنت.";
+"scanner.error.generic" = "حدث خطأ ما. يرجى المحاولة مرة أخرى.";
+
+/* النتيجة */
+"result.title" = "نتيجة المسح";
+"result.back" = "رجوع";
+"result.triggers" = "تم العثور على محفزات FODMAP";
+"result.ingredients" = "المكونات المحللة";
+"result.serving" = "دليل حجم الحصة";
+"result.scan_another" = "مسح آخر";
+"result.unlock_portions" = "فتح الحصص";
+"result.unlock_subtitle" = "احصل على أحجام الحصص المعتمدة من Monash مع Premium.";
+
+/* السجل */
+"history.title" = "السجل";
+"history.empty" = "لا توجد عمليات مسح بعد";
+"history.empty_sub" = "امسح منتجًا لرؤيته هنا.";
+"history.locked" = "قم بالترقية لرؤية السجل الكامل";
+
+/* المحفوظات */
+"saved.title" = "الأطعمة المحفوظة";
+"saved.empty" = "لا توجد أطعمة محفوظة بعد";
+"saved.empty_sub" = "اضغط على الإشارة المرجعية في أي نتيجة مسح لحفظها.";
+
+/* الإعدادات */
+"settings.title" = "الإعدادات";
+"settings.premium_active" = "Premium نشط";
+"settings.upgrade" = "الترقية إلى Premium";
+"settings.upgrade_sub" = "عمليات مسح غير محدودة + تحليل كامل";
+"settings.diet" = "إعدادات النظام الغذائي";
+"settings.strict_mode" = "الوضع الصارم";
+"settings.strict_mode_sub" = "عامل عناصر التنبيه كعناصر يجب تجنبها";
+"settings.about" = "حول هذا التطبيق";
+"settings.legal" = "قانوني";
+"settings.privacy" = "سياسة الخصوصية";
+"settings.terms" = "شروط الاستخدام";
+"settings.restore" = "استعادة المشتريات";
+"settings.version" = "الإصدار";
+"settings.fodmap_data" = "بيانات FODMAP";
+"settings.restored_title" = "تم استعادة المشتريات";
+"settings.disclaimer" = "هذا التطبيق للأغراض الإعلامية فقط ولا يشكل نصيحة طبية. استشر دائمًا أخصائي تغذية مسجلًا أو مقدم رعاية صحية للحصول على توجيهات غذائية شخصية. تستند بيانات FODMAP إلى أبحاث جامعة موناش.";
+
+/* جدار الدفع */
+"paywall.title" = "فتح الماسح الكامل";
+"paywall.subtitle" = "اعرف بالضبط ما هو آمن لك";
+"paywall.feature.1" = "مسح باركود غير محدود";
+"paywall.feature.2" = "تحليل كامل للمكونات";
+"paywall.feature.3" = "إرشادات حجم الحصة";
+"paywall.feature.4" = "سجل مسح كامل";
+"paywall.continue_free" = "الاستمرار مجانًا";
+"paywall.restore" = "استعادة المشتريات";
+"paywall.cancel" = "إلغاء في أي وقت";
+"paywall.best_value" = "أفضل قيمة";
+
+/* الإعداد */
+"onboarding.next" = "التالي";
+"onboarding.get_started" = "فتح الماسح الكامل";
+"onboarding.continue_free" = "الاستمرار مجانًا";
+"onboarding.screen1.title" = "اعرف ما هو آمن.\nفورًا.";
+"onboarding.screen1.subtitle" = "وجّه الكاميرا نحو أي ملصق غذائي. احصل على إجابة في ثوانٍ.";
+"onboarding.screen2.title" = "محفزات القولون العصبي،\nمفككة.";
+"onboarding.screen2.subtitle" = "بناءً على إرشادات FODMAP من جامعة موناش.";
+"onboarding.screen3.title" = "أخيرًا، تسوّق\ndون خوف.";
+"onboarding.screen3.subtitle" = "أكثر من 250,000 مكون تم تحليله. يتم التحديث بانتظام.";
